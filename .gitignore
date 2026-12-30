@@ -1,0 +1,17 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+secrets.*
+credentials.json
+
+# Temporary exports
+*.tmp
+*.bak

@@ -1,0 +1,4 @@
+Company,Contact,Email,Org_Type,Team_Size,Signal,Source
+Apex EdTech Labs,ops,ops@apex-edtech.example,EdTech,120,workflow automation audit,SYNTH_CSV
+Kaveri Cloud MSME,founder,founder@kaveri-cloud.example,MSME SaaS,35,workshop sponsor inquiry,SYNTH_CSV
+Buxar Tech College,cell,cell@buxar-college.example,College,250,student api workshop,SYNTH_CSV
