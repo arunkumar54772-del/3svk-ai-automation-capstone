@@ -1,3 +1,7 @@
+# Google Sheets schema reference
+
+These headers describe the tabs created by the Apps Script modules. The sample lead CSV contains synthetic records only.
+
 - `Raw_Sample_Leads`: Company, Contact, Email, Org_Type, Team_Size, Signal, Source
 - `Leads_Master`: Lead_Key, Company, Email, Domain, Org_Type, Score, Tier, Status, Updated_At
 - `Clean_Leads`: Lead_Key, Company, Email, Domain, Org_Type, Score, Tier, Status, Dispatched_At, Last_Event
@@ -11,3 +15,4 @@
 - `System_Health`: Check_ID, Timestamp, Component, Status, Details
 - `Capstone_Checkpoints`: Run_ID, Stage, Status, Updated_At, Message
 - `Run_Logs`: Run_ID, Timestamp, Stage, Status, Duration_Ms, Details
+
