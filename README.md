@@ -86,12 +86,17 @@ See [Architecture & data flow](docs/architecture.md) for details and current bou
 
 ```text
 .
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── PULL_REQUEST_TEMPLATE.md
+├── .gitignore
 ├── README.md
 ├── SECURITY.md
 ├── assets/
 │   └── project-banner.svg
 ├── docs/
 │   ├── architecture.md
+│   ├── LICENSING-NOTE.md
 │   ├── implementation-notes.md
 │   ├── setup-and-validation.md
 │   └── screenshots/
@@ -179,6 +184,10 @@ This README describes the code present in this repository. It does not claim an 
 - [Google Apps Script documentation](https://developers.google.com/apps-script)
 - [Spreadsheet service](https://developers.google.com/apps-script/reference/spreadsheet)
 - [URL Fetch service](https://developers.google.com/apps-script/reference/url-fetch)
+
+## Licensing
+
+No license is included yet. Review [the licensing note](docs/LICENSING-NOTE.md) and confirm redistribution rights before adding an open-source license.
 
 ## Author
 
