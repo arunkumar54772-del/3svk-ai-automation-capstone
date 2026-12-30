@@ -10,3 +10,6 @@ secrets.*
 credentials.json
 *.tmp
 *.bak
+
+# Private certificate dataset; keep the sanitized example tracked
+certificates.json
