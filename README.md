@@ -1,6 +1,18 @@
 # 3SVK AI Automation Capstone
+## Execution Evidence
+
+### Apps Script final verification
+![Apps Script execution completed](assets/screenshots/apps-script-execution.webp)
+
+### Pipeline checkpoints
+![Pipeline checkpoints showing successful stages](assets/screenshots/pipeline-checkpoints.webp)
+
+### Pipeline run logs
+![Pipeline run logs showing successful weekly runs](assets/screenshots/pipeline-run-logs.webp)
+
 
 **AI Automation & Workflow Engineering | Google Apps Script · JavaScript · Google Sheets · LLM Integration**
+
 
 An end-to-end AI automation and workflow engineering capstone developed as part of a four-week virtual internship. This project demonstrates B2B lead enrichment, automated workflow management, webhook event logging, AI-assisted reply classification, human approval queues, SLA monitoring, and operational diagnostics.
 
