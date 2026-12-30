@@ -1,2 +1,9 @@
-EADME.md
-
+[
+  {
+    "cert_id": "3SVK-CERT-DEMO-001",
+    "intern_name": "Arun Kumar",
+    "intern_id": "3SVK-AI-69",
+    "track": "AI Automation & Workflow Engineering",
+    "status": "SUBMITTED_PENDING_REVIEW"
+  }
+]
