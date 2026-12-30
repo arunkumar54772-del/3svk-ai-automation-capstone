@@ -1,9 +1,9 @@
 [
   {
-    "cert_id": "3SVK-CERT-DEMO-001",
-    "intern_name": "Arun Kumar",
-    "intern_id": "3SVK-AI-69",
-    "track": "AI Automation & Workflow Engineering",
-    "status": "SUBMITTED_PENDING_REVIEW"
+    "cert_id": "DEMO-CERT-0001",
+    "intern_name": "Example Intern",
+    "intern_id": "DEMO-INTERN-0001",
+    "track": "Example Learning Track",
+    "status": "SAMPLE_PENDING_REVIEW"
   }
 ]
